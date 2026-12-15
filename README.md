@@ -6,11 +6,13 @@ Translator Phone слушает речь, переводит и произнос
 
 - 29 языков
 - Голос и текст
-- Android · iPhone скоро
+- Android · iPhone
 
 ## Скачать
 
 ### [Translator Phone в Google Play](https://play.google.com/store/apps/details?id=com.veliksoft.translate)
+
+### [Translator Phone в App Store](https://apps.apple.com/app/id6819704574)
 
 ## Ссылки
 
