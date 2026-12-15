@@ -6,11 +6,13 @@ Translator Phone listens, translates and speaks the translation aloud — face t
 
 - 29 languages
 - Voice and text
-- Android · iPhone soon
+- Android · iPhone
 
 ## Download
 
 ### [Translator Phone on Google Play](https://play.google.com/store/apps/details?id=com.veliksoft.translate)
+
+### [Translator Phone on the App Store](https://apps.apple.com/app/id6819704574)
 
 ## Links
 
